@@ -6,7 +6,7 @@
   
 <h2> -about me- </h2> 
   
-- currently studying **Computer Science**
+- **Computer Science**
 - 🌐 hack the world
 
 
